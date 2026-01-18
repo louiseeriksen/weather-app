@@ -1,0 +1,155 @@
+body {
+  background: #e4e9ff;
+}
+
+/* Main Container */
+
+.container {
+  display: relative;
+  margin: 0 auto;
+  margin-top: 40px;
+  border-radius: 10px;
+  width: 470px;
+  padding: 25px;
+  background: #ffffff;
+  box-shadow: 0px 10px 20px #3f1e214f;
+}
+
+/* Main Elements */
+
+a {
+  color: #7b8bd4;
+
+  text-decoration: none;
+  transition: 150ms ease-in-out;
+}
+
+a:hover {
+  color: #ff6f87;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+section {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+footer {
+  text-align: center;
+  font-size: 14px;
+  margin: 24px 0 0;
+}
+
+header {
+  display: flex;
+  justify-content: left;
+}
+
+p {
+  color: #a5a5a5;
+}
+
+main {
+  margin: 0 0 10px;
+}
+
+main h1 {
+  margin: 21px 0 0;
+}
+
+main p {
+  margin: 8px 0 21.44px;
+  line-height: 22px;
+}
+
+main p strong {
+  color: #ff4f6c;
+  font-weight: lighter;
+}
+
+input {
+  border: 0;
+  border-radius: 5px;
+  margin: 0;
+  padding: 12px 10px;
+}
+
+/* Classes for Main */
+
+main .weather-details {
+  position: relative;
+  left: 6px;
+}
+
+.current-weather {
+  display: flex;
+  justify-content: space-between;
+}
+
+.temperature {
+  position: relative;
+  top: 25px;
+  right: 12px;
+}
+
+.temperature strong {
+  font-size: 70px;
+}
+
+.emoji {
+  font-size: 28px;
+  position: relative;
+  top: -12px;
+}
+
+.day-celsius {
+  position: relative;
+  top: -35px;
+}
+
+/* Classes for Section */
+section div {
+  margin: 8px 8px 2px 8px;
+}
+
+section div span {
+  margin: 0 4px 0;
+}
+
+section div .day-celsius {
+  position: relative;
+  top: -10px;
+  font-weight: bold;
+  color: rgb(243, 165, 178);
+}
+
+section div .day-celsius .head-temp {
+  color: #ff4f6c;
+}
+
+section div .emoji {
+  font-size: 22px;
+  position: relative;
+  left: 22px;
+  top: -8px;
+  margin: 20px 0px;
+}
+
+section div .day {
+  position: relative;
+  left: 14px;
+  color: #9c9c9c;
+}
+
+/* Classes for Forms */
+
+.input-city {
+  width: 325px;
+  background: #fff0f3;
+}
+
+.input-search {
+  background: #91a6d3;
+  padding: 12px 35px;
+}
